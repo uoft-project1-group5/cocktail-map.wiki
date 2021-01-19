@@ -27,12 +27,14 @@ _To be updated as we are using Foundation CSS for the first time. Please use bes
 ### CSS
 * **kebab-case** for naming classes and IDs.
 * Try to keep "sections" of CSS together for easy comprehension.
+* Consider using "variable" names for primary colour, secondary colour, tertiary colour etc.
 * Comment lots!
 
 ### JS
 * **camelCase** for variable and function naming.
 * Keep logical "blocks" of code together for easy comprehension.
 * Be mindful of changing variable names or adjusting functions that you are not directly working on. Communicate with partners.
+* Comment lots!
 
 ## Branch Management
 **main** will be our release branch. Typically, we will not update this branch except for major development milestones.  
