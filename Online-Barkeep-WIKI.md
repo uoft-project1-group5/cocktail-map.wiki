@@ -9,14 +9,14 @@ Once potential clients click onto the page off of any social media. They will la
 * When clicked on the **Student Portal** button, then the page should go to student-portal.html. 
 
 2. Hero with a Sign-up form.
-* On the hero page should be a sign-up form with an submit button that would send off their request. 
+* On the hero page should be a sign-up form with an submit button that would send off their request. Essentially like an email service that when you fill in the necessary information it will be sent off to our team which we will review and reach out for more information and next steps in the sign up process.  
 
 3. About us section with our mission statement/ brief company goals 
 * (i.e. Online Barkeep is a subscription based website which will allow learners access to ingredients and recipes to foster a learning environment to prepare students for the work-field...)
 
 4. Subscriptions Page
 * Subscription page should detail out what the prices listed are in a form 
-* (i.e. $10/ month for unlimited access,...)
+> > * $10/ month for unlimited access
 
 5 Footer/ Contact Us
 * When clicked onto the footer should be greeted with a heart that says Mix and Drink Responsibly to deter abuse of the website. as well as general contact info with an iframe map location and address.
