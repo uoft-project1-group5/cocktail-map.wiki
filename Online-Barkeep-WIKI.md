@@ -17,6 +17,7 @@ Once potential clients click onto the page off of any social media. They will la
 4. Subscriptions Page
 * Subscription page should detail out what the prices listed are in a form 
 > > * $10/ month for unlimited access
+> > * $100/ year for year of access
 
 5 Footer/ Contact Us
 * When clicked onto the footer should be greeted with a heart that says Mix and Drink Responsibly to deter abuse of the website. as well as general contact info with an iframe map location and address.
