@@ -12,7 +12,7 @@ Once potential clients click onto the page off of any social media. They will la
 * On the hero page should be a sign-up form with an submit button that would send off their request. Essentially like an email service that when you fill in the necessary information it will be sent off to our team which we will review and reach out for more information and next steps in the sign up process.  
 
 3. About us section with our mission statement/ brief company goals 
-> > * Online Barkeep is a subscription based website which will allow learners access to ingredients and recipes to foster a learning environment to prepare students for the work-field. We at Online Barkeep believe in bringing a positive learning experience coupled by our massive database of drinks to create the perfect learning experiences. We are dedicated to create world class bartenders who will succeed and thrive in every environment. Join today and get unlimited access and learn how to make the perfect cocktails and ingredients. 
+> > * Online Barkeep is a subscription based website which will allow learners access to ingredients and recipes to foster a learning environment to prepare students for the work-field. We at Online Barkeep believe in bringing a positive learning experience coupled by our massive database of drinks to create the perfect learning experiences. We are dedicated to create world class bartenders who will succeed and thrive in every environment. Join today, and get unlimited access to all the ingredients and learn how to signature the perfect cocktails 
 
 4. Subscriptions Page
 * Subscription page should detail out what the prices listed are in a form 
